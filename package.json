@@ -5,6 +5,11 @@
   "version": "0.1.0",
   "publisher": "local",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/onewesong/arc-bench.git",
+    "directory": "codex-chat-preview"
+  },
   "engines": { "vscode": "^1.85.0" },
   "categories": ["Other"],
   "activationEvents": ["onCommand:codexChatPreview.open"],
