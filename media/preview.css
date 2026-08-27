@@ -26,6 +26,11 @@ button:hover { background: var(--vscode-button-hoverBackground); }
 .timeline { max-width: 1000px; margin: auto; padding: 0 24px 32px; scroll-margin-top: 76px; }
 .card { border: 1px solid var(--vscode-panel-border); border-left: 4px solid var(--vscode-textLink-foreground); border-radius: 6px; margin: 12px 0; padding: 14px 16px; background: var(--vscode-editorWidget-background); }
 .card.role-user { border-left-color: #3b9d62; } .card.role-assistant { border-left-color: #4c9be8; } .card.role-developer { border-left-color: #b77ee8; }
+.message-card { cursor: pointer; }
+.message-card:focus-visible { outline: 2px solid var(--vscode-focusBorder); outline-offset: 3px; }
+.message-card:not(.expanded) .content { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+.message-card.expanded .content { display: block; }
+.message-hint { display: block; margin-top: 8px; color: var(--vscode-textLink-foreground); font-size: .76rem; text-align: right; }
 .card.reasoning { border-left-color: #d6a649; } .card.tool { border-left-color: #d07a45; } .card.event { border-left-color: #7f8c9a; }
 .card.error { border-left-color: var(--vscode-errorForeground); }
 .card-header { display: flex; justify-content: space-between; gap: 12px; color: var(--vscode-descriptionForeground); font-size: .85rem; }
