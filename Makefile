@@ -2,7 +2,7 @@ SHELL := /bin/bash
 
 NPM ?= npm
 CODE ?= code
-EXTENSION_ID := local.codex-chat-preview
+EXTENSION_ID := onewesong.codex-chat-preview
 VSIX := $(shell node -p "require('./package.json').name + '-' + require('./package.json').version + '.vsix'")
 
 .PHONY: help install-deps compile typecheck test package install uninstall status clean
