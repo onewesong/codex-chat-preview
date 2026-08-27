@@ -3,16 +3,15 @@
   "displayName": "Codex Chat Preview",
   "description": "Preview Codex JSONL chat sessions as a readable timeline.",
   "version": "0.1.0",
-  "publisher": "local",
+  "publisher": "onewesong",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/onewesong/arc-bench.git",
+    "url": "https://github.com/onewesong/codex-chat-preview.git",
     "directory": "codex-chat-preview"
   },
   "engines": { "vscode": "^1.85.0" },
   "categories": ["Other"],
-  "activationEvents": ["onCommand:codexChatPreview.open"],
   "main": "./dist/extension.js",
   "contributes": {
     "commands": [
