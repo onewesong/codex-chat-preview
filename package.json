@@ -39,6 +39,7 @@
     "watch": "node esbuild.mjs --watch",
     "test": "npm run compile && tsx --test test/parser.test.ts",
     "typecheck": "tsc --noEmit",
+    "render-web": "tsx scripts/render-web.ts",
     "package": "npm run compile && npx --yes @vscode/vsce package --no-dependencies"
   },
   "dependencies": {
