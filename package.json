@@ -2,7 +2,7 @@
   "name": "codex-chat-preview",
   "displayName": "Codex Chat Preview",
   "description": "Preview Codex JSONL chat sessions as a readable timeline.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "onewesong",
   "license": "MIT",
   "repository": {
