@@ -1,0 +1,20 @@
+:root { color-scheme: light dark; font-family: var(--vscode-font-family); color: var(--vscode-foreground); background: var(--vscode-editor-background); }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 24px; line-height: 1.55; }
+.toolbar { position: sticky; top: 0; z-index: 2; padding: 12px 0; margin-bottom: 20px; background: var(--vscode-editor-background); border-bottom: 1px solid var(--vscode-panel-border); }
+.toolbar h1 { margin: 0 0 6px; font-size: 1.35rem; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px 16px; color: var(--vscode-descriptionForeground); font-size: .9rem; }
+button { color: var(--vscode-button-foreground); background: var(--vscode-button-background); border: 0; border-radius: 3px; padding: 5px 10px; cursor: pointer; }
+button:hover { background: var(--vscode-button-hoverBackground); }
+.actions { display: flex; gap: 8px; margin-top: 10px; }
+.timeline { max-width: 1000px; margin: auto; }
+.card { border: 1px solid var(--vscode-panel-border); border-left: 4px solid var(--vscode-textLink-foreground); border-radius: 6px; margin: 12px 0; padding: 14px 16px; background: var(--vscode-editorWidget-background); }
+.card.role-user { border-left-color: #3b9d62; } .card.role-assistant { border-left-color: #4c9be8; } .card.role-developer { border-left-color: #b77ee8; }
+.card.reasoning { border-left-color: #d6a649; } .card.tool { border-left-color: #d07a45; } .card.event { border-left-color: #7f8c9a; }
+.card.error { border-left-color: var(--vscode-errorForeground); }
+.card-header { display: flex; justify-content: space-between; gap: 12px; color: var(--vscode-descriptionForeground); font-size: .85rem; }
+.role { font-weight: 600; color: var(--vscode-foreground); text-transform: capitalize; }
+.content { margin-top: 10px; overflow-wrap: anywhere; } .content pre { overflow: auto; padding: 10px; background: var(--vscode-textCodeBlock-background); }
+.content code { font-family: var(--vscode-editor-font-family); } .content table { border-collapse: collapse; } .content th, .content td { border: 1px solid var(--vscode-panel-border); padding: 5px 8px; }
+details > summary { cursor: pointer; color: var(--vscode-textLink-foreground); } details pre { white-space: pre-wrap; }
+.empty { color: var(--vscode-descriptionForeground); padding: 28px 0; }
